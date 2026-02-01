@@ -1,0 +1,8 @@
+# Vim swap files
+*.swp
+
+# Build Products
+bin/
+obj/
+.cache/
+compile_commands.json
